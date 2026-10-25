@@ -45,6 +45,9 @@ All notable changes to this project will be documented in this file.
 
 ### Changed
 
+- Refreshed homepage `ARTICLES` engagement counts from the `@carefreeinv`
+  promoting posts observed on 2026-10-24. Titles, summaries, tags, and permalinks
+  are unchanged. `metricsAsOf` on all eight rows is that date.
 - Removed the large heading above the hero slider so it no longer competes with
   the slide titles. The page keeps its single `<h1>` ("Business Optimization,
   Efficiency & Marketing") as visually hidden text for screen readers and
