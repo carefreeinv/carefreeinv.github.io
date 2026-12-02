@@ -6,10 +6,9 @@ All notable changes to this project will be documented in this file.
 
 ### Added
 
-- Added a homepage About section (`#about`) with Carefree Investments LLC
-  (founded 2022), a we-voice brief on idea investment and spinning up
-  companies, and an owner bio for Daniel William Love with a thumbnail
-  (`images/daniel.jpg`) to the left of the copy.
+- Added a homepage About section (`#about`) for Carefree Investments LLC
+  (founded 2022): Idea Investment copy, owner bio and thumbnail for
+  Daniel William Love, and Book a Session / Get Involved / Connect links.
   Nav includes About; `https://carefreeinv.com/#about` (and the
   `daniellove.com` redirect) now lands on that section.
 - Added a Voice-Updated Websites service card (`#service-voice-websites`)
