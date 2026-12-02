@@ -6,7 +6,10 @@ All notable changes to this project will be documented in this file.
 
 ### Added
 
-<<<<<<< HEAD
+- Added a homepage About section (`#about`) with Carefree Investments LLC
+  (founded 2022), company scope, and owner bio for Daniel William Love.
+  Nav includes About; `https://carefreeinv.com/#about` (and the
+  `daniellove.com` redirect) now lands on that section.
 - Added a Voice-Updated Websites service card (`#service-voice-websites`)
   right after Business Rocket Boost in the homepage Services section,
   cross-linked with Business Rocket Boost both ways, plus a matching hero
@@ -16,10 +19,8 @@ All notable changes to this project will be documented in this file.
   first card in the homepage Services section, with its tagline, accelerator
   description, and four launch stages (Ignition, Liftoff, Course Correction,
   Orbit), linking to booking.
-=======
 - Added “Save with Grok Bot + Jev” to the homepage Articles block
   (`ARTICLES` in `index.html`), linking to the live `@carefreeinv` X Article.
->>>>>>> b7a6560 (adding new article)
 - Added project filter deep links: `/?filter=Drupal,Software` (also `filters=`),
   `/#filter=Drupal,Software`, and `/#projects:Drupal,Software` pre-select those
   project filter(s) (case-insensitive, unknown names ignored) and scroll to the

@@ -18,6 +18,25 @@
     gtag('js', new Date());
     gtag('config', 'G-74LD7QY7FF');
     </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Carefree Investments LLC",
+        "url": "https://carefreeinv.com/",
+        "foundingDate": "2022",
+        "founder": {
+            "@type": "Person",
+            "name": "Daniel William Love",
+            "jobTitle": "Owner",
+            "url": "https://www.linkedin.com/in/danielwilliamlove/",
+            "sameAs": [
+                "https://www.linkedin.com/in/danielwilliamlove/",
+                "https://hackaday.io/yesnoio"
+            ]
+        }
+    }
+    </script>
     <style>
         :root {
             --primary: #0b1f3a;
@@ -561,6 +580,60 @@
             text-align: center;
             position: relative;
             z-index: 1;
+        }
+
+        /* Company + owner intro — separate from the navy .about services band */
+        .about-company {
+            padding: 6rem 0;
+            background: white;
+            scroll-margin-top: 1.5rem;
+        }
+
+        .about-company h2 {
+            font-size: 3rem;
+            font-weight: 300;
+            color: var(--primary);
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .about-company-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: start;
+        }
+
+        .about-company-grid h3 {
+            font-size: 1.6rem;
+            font-weight: 400;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .about-company-grid p {
+            color: var(--text);
+            font-size: 1.05rem;
+            line-height: 1.85;
+            margin-bottom: 1rem;
+        }
+
+        .about-company-links {
+            margin-top: 0.5rem;
+        }
+
+        .about-company-links a {
+            color: var(--accent);
+            font-weight: 600;
+            text-decoration: none;
+            margin-right: 1.5rem;
+        }
+
+        .about-company-links a:hover,
+        .about-company-links a:focus-visible {
+            color: var(--primary);
+            text-decoration: underline;
+            text-underline-offset: 3px;
         }
 
         .about h2 {
@@ -1570,8 +1643,14 @@
 
             .section-title h2,
             .about h2,
+            .about-company h2,
             .contact h2 {
                 font-size: 2rem;
+            }
+
+            .about-company-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
             }
 
             .services-grid {
@@ -1717,6 +1796,7 @@
                 </button>
                 <ul id="site-menu">
                     <li><a href="#articles">Articles</a></li>
+                    <li><a href="#about">About</a></li>
                     <li><a href="#services">Services</a></li>
                     <li><a href="#projects">Projects</a></li>
                     <li><a href="#news">News</a></li>
@@ -2571,11 +2651,31 @@
         })();
         </script>
 
+        <section id="about" class="about-company">
+            <div class="container">
+                <h2 class="serif">About</h2>
+                <div class="about-company-grid">
+                    <div>
+                        <h3 class="serif">Carefree Investments LLC</h3>
+                        <p>Carefree Investments LLC is a privately held company founded in 2022 by Daniel William Love. We invest and build at the intersection of real estate and technology — with in-house work across investing, innovation, engineering, creative services, technical services, and more. We build, innovate, and act: acquisitions and operating businesses are enhanced with software, AI, hardware, media, and consulting, with startup speed and investment discipline.</p>
+                    </div>
+                    <div>
+                        <h3 class="serif">Daniel William Love</h3>
+                        <p>Daniel William Love is the owner of Carefree Investments LLC and its lead developer. He has been building websites since 1997, shipped a custom CMS in 2004, and has worked in Drupal since 2010 (Acquia-certified), alongside full-stack software, IoT, and open hardware. As yesnoio on Hackaday.io he publishes maker and engineering projects — including Retro Modules (2015 Hackaday Prize) — spanning PCB design, CNC, 3D printing, and shop-floor tools. His practice also covers creative production (video, photography, audio) and technical services that sit next to the firm’s investing and innovation work.</p>
+                        <p class="about-company-links">
+                            <a href="https://www.linkedin.com/in/danielwilliamlove/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                            <a href="https://hackaday.io/yesnoio" target="_blank" rel="noopener noreferrer">Hackaday.io</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <section id="services" class="about">
             <div class="container">
                 <div class="about-content">
                     <h2 class="serif">Services</h2>
-                    <p>We primarily help businesses run leaner and grow faster through our Business Rocket Boost accelerator, efficiency systems, and marketing services. Business Rocket Boost gets your business moving faster and running leaner, starting in the very first session. Founded in 2022, the company was born from a simple idea: combine the stability of real estate with the innovation of technology. We build, innovate, and act. Acquisitions are quickly enhanced with software development, AI integration, media production, and related consulting. We operate with startup energy and agility, moving fast while staying grounded in sound investment principles, driven by the mission to build things that matter.</p>
+                    <p>We primarily help businesses run leaner and grow faster through our Business Rocket Boost accelerator, efficiency systems, and marketing services. Business Rocket Boost gets your business moving faster and running leaner, starting in the very first session.</p>
                 </div>
 
                 <div class="services-grid">
