@@ -617,6 +617,25 @@
             margin-bottom: 1rem;
         }
 
+        .about-owner {
+            display: flex;
+            gap: 1.25rem;
+            align-items: flex-start;
+        }
+
+        .about-owner-photo {
+            width: 120px;
+            height: auto;
+            flex-shrink: 0;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+
+        .about-owner-bio {
+            min-width: 0;
+            flex: 1;
+        }
+
         .about-company-links {
             margin-top: 0.5rem;
         }
@@ -1652,6 +1671,10 @@
                 gap: 2rem;
             }
 
+            .about-owner-photo {
+                width: 88px;
+            }
+
             .services-grid {
                 grid-template-columns: 1fr;
             }
@@ -2656,19 +2679,22 @@
                 <div class="about-company-grid">
                     <div>
                         <h3 class="serif">Carefree Investments LLC</h3>
-                        <p>Founded in 2022, Carefree Investments LLC is a privately held company. We practice idea investment: incubating opportunities, and doing what is necessary when a great idea, invention, or innovation appears. Our main charter is to invest, and to acquire or spin up companies that specialize in delivering great product.</p>
+                        <p>Founded in 2022, Carefree Investments LLC is a privately held company. We practice Idea Investment: incubating opportunities and doing what is necessary when a great idea, invention, or innovation appears. Our main charter is to invest and to acquire, create and sell companies that specialize in delivering great product.</p>
                         <p class="about-company-links">
                             <a href="https://calendly.com/carefreeinv/10m" target="_blank" rel="noopener noreferrer">Book a Session</a>
                             <a href="https://github.com/carefreeinv" target="_blank" rel="noopener noreferrer">Get Involved</a>
                         </p>
                     </div>
-                    <div>
-                        <h3 class="serif">Daniel William Love</h3>
-                        <p>Daniel William Love is the owner. He founded the firm and remains its principal. To deal with Carefree Investments is to deal with him.</p>
-                        <p>Twenty-plus years in software. Ten-plus in hardware. Eight-plus in business. Three-plus in AI. That is the working depth on the other side of the table — capital and craft from the same person, ready to put them on yours.</p>
-                        <p class="about-company-links">
-                            <a href="https://www.linkedin.com/in/danielwilliamlove/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                        </p>
+                    <div class="about-owner">
+                        <img class="about-owner-photo" src="images/daniel.jpg" width="120" height="160" alt="Daniel William Love">
+                        <div class="about-owner-bio">
+                            <h3 class="serif">Daniel William Love</h3>
+                            <p>Daniel William Love founded Carefree Investments with a long-term vision of broad growth and innovation.</p>
+                            <p>He has twenty-plus years in software, ten-plus in hardware, ten-plus in business, three-plus in AI. Capital and craft from the same person, ready to move.</p>
+                            <p class="about-company-links">
+                                <a href="https://www.linkedin.com/in/danielwilliamlove/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                            </p>
+                        </div>
                     </div>
                 </div>
             </div>
