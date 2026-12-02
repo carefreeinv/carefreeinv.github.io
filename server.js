@@ -3,7 +3,10 @@ const http = require('http');
 const fs = require('fs');
 const path = require('path');
 
-const PORT = Number(process.env.PORT || 3000);
+const PREFERRED_PORT = 3000;
+const PORT_SCAN_MAX = 3019;
+const PORT_EXPLICIT = process.env.PORT !== undefined && process.env.PORT !== '';
+const PORT = Number(PORT_EXPLICIT ? process.env.PORT : PREFERRED_PORT);
 
 function decodeXmlEntities(value) {
   return String(value || '')
@@ -147,16 +150,74 @@ const requestHandler = async (req, res) => {
   });
 };
 
-// Prefer HTTPS on the main dev port when certs are available.
-let server;
-if (options.key && options.cert) {
-  server = https.createServer(options, requestHandler);
-  console.log(`HTTPS Server running at https://localhost:${PORT}`);
-} else {
-  server = http.createServer(requestHandler);
-  console.log(`HTTP Server running at http://localhost:${PORT}`);
+function createServer() {
+  if (options.key && options.cert) {
+    return https.createServer(options, requestHandler);
+  }
+  return http.createServer(requestHandler);
 }
 
-server.listen(PORT, () => {
+function listenOn(port) {
+  return new Promise((resolve, reject) => {
+    const server = createServer();
+    const onError = (err) => {
+      server.close(() => reject(err));
+    };
+    server.once('error', onError);
+    server.listen(port, () => {
+      server.removeListener('error', onError);
+      resolve(server);
+    });
+  });
+}
+
+function logRunning(server) {
+  const httpsOn = typeof https.Server === 'function' && server instanceof https.Server;
+  const addr = server.address();
+  const port = addr && addr.port;
+  const scheme = httpsOn ? 'https' : 'http';
+  console.log(`${httpsOn ? 'HTTPS' : 'HTTP'} Server running at ${scheme}://localhost:${port}`);
   console.log('Press Ctrl+C to stop the server');
+}
+
+function failBusy(port) {
+  console.error(`Port ${port} is already in use by another process.`);
+  console.error(`Stop that process, or start on a different port: PORT=${port + 1} npm start`);
+  process.exit(1);
+}
+
+async function startServer() {
+  if (PORT_EXPLICIT) {
+    try {
+      const server = await listenOn(PORT);
+      logRunning(server);
+    } catch (err) {
+      if (err && err.code === 'EADDRINUSE') failBusy(PORT);
+      throw err;
+    }
+    return;
+  }
+
+  for (let port = PREFERRED_PORT; port <= PORT_SCAN_MAX; port++) {
+    try {
+      const server = await listenOn(port);
+      if (port !== PREFERRED_PORT) {
+        console.log(`Port ${PREFERRED_PORT} is in use; using ${port}.`);
+      }
+      logRunning(server);
+      return;
+    } catch (err) {
+      if (!err || err.code !== 'EADDRINUSE') throw err;
+    }
+  }
+
+  const server = await listenOn(0);
+  const actual = server.address().port;
+  console.log(`Port ${PREFERRED_PORT} is in use; using ${actual}.`);
+  logRunning(server);
+}
+
+startServer().catch((err) => {
+  console.error(err && err.message ? err.message : err);
+  process.exit(1);
 });

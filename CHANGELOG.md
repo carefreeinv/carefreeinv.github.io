@@ -108,6 +108,10 @@ All notable changes to this project will be documented in this file.
 
 ### Fixed
 
+- `npm start` no longer crashes with an unhandled `EADDRINUSE` stack when
+  port 3000 is taken. It moves to the next free port (3001–3019, then an
+  OS-assigned port) and prints the URL. An explicit `PORT=` still binds
+  that port or exits 1 with a short message.
 - Fixed the address bar not following the Projects filters: selecting or
   deselecting a filter now updates the URL in place (no reload, no new history
   entry) to `?filter=A,B`. The default `Active` filter gives a clean URL and
