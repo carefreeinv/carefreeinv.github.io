@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Carefree Investments LLC | Business Optimization, Efficiency & Marketing</title>
+    <title>Carefree Investments LLC | Business Rocket Boost, Efficiency & Marketing</title>
     <meta name="description" content="Carefree Investments helps businesses streamline operations, cut inefficiency, and grow through strategic marketing, software development, and AI systems — backed by strategic real estate investments.">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230b1f3a'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Lato,sans-serif' font-size='30' fill='%235c8cc4'%3EC%3C/text%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,6 +17,24 @@
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-74LD7QY7FF');
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Carefree Investments LLC",
+        "url": "https://carefreeinv.com/",
+        "foundingDate": "2022",
+        "founder": {
+            "@type": "Person",
+            "name": "Daniel William Love",
+            "jobTitle": "Owner",
+            "url": "https://www.linkedin.com/in/danielwilliamlove/",
+            "sameAs": [
+                "https://www.linkedin.com/in/danielwilliamlove/"
+            ]
+        }
+    }
     </script>
     <style>
         :root {
@@ -478,6 +496,18 @@
             z-index: 0;
         }
 
+        .about .service-card.rocket-boost::after {
+            background-image: 
+                linear-gradient(to bottom, var(--primary), rgba(26, 58, 74, 0.85)),
+                url('images/consulting.jpg');
+        }
+
+        .about .service-card.voice-websites::after {
+            background-image: 
+                linear-gradient(to bottom, var(--primary), rgba(26, 58, 74, 0.85)),
+                url('images/littletown.jpg');
+        }
+
         .about .service-card.real-estate::after {
             background-image: 
                 linear-gradient(to bottom, var(--primary), rgba(26, 58, 74, 0.85)),
@@ -532,12 +562,96 @@
             text-shadow: 0 0 8px rgba(0, 0, 0, 0.8), 0 0 16px rgba(0, 0, 0, 0.6);
         }
 
+        .about .service-card p a {
+            color: #b8d4f5;
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+
+        .about .service-card p a:hover,
+        .about .service-card p a:focus-visible {
+            color: #ffffff;
+        }
+
         .about-content {
             max-width: 800px;
             margin: 0 auto;
             text-align: center;
             position: relative;
             z-index: 1;
+        }
+
+        /* Company + owner intro — separate from the navy .about services band */
+        .about-company {
+            padding: 6rem 0;
+            background: white;
+            scroll-margin-top: 1.5rem;
+        }
+
+        .about-company h2 {
+            font-size: 3rem;
+            font-weight: 300;
+            color: var(--primary);
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .about-company-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: start;
+        }
+
+        .about-company-grid h3 {
+            font-size: 1.6rem;
+            font-weight: 400;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .about-company-grid p {
+            color: var(--text);
+            font-size: 1.05rem;
+            line-height: 1.85;
+            margin-bottom: 1rem;
+        }
+
+        .about-owner {
+            display: flex;
+            gap: 1.25rem;
+            align-items: flex-start;
+        }
+
+        .about-owner-photo {
+            width: 120px;
+            height: auto;
+            flex-shrink: 0;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+
+        .about-owner-bio {
+            min-width: 0;
+            flex: 1;
+        }
+
+        .about-company-links {
+            margin-top: 0.5rem;
+        }
+
+        .about-company-links a {
+            color: var(--accent);
+            font-weight: 600;
+            text-decoration: none;
+            margin-right: 1.5rem;
+        }
+
+        .about-company-links a:hover,
+        .about-company-links a:focus-visible {
+            color: var(--primary);
+            text-decoration: underline;
+            text-underline-offset: 3px;
         }
 
         .about h2 {
@@ -1547,8 +1661,18 @@
 
             .section-title h2,
             .about h2,
+            .about-company h2,
             .contact h2 {
                 font-size: 2rem;
+            }
+
+            .about-company-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .about-owner-photo {
+                width: 88px;
             }
 
             .services-grid {
@@ -1694,6 +1818,7 @@
                 </button>
                 <ul id="site-menu">
                     <li><a href="#articles">Articles</a></li>
+                    <li><a href="#about">About</a></li>
                     <li><a href="#services">Services</a></li>
                     <li><a href="#projects">Projects</a></li>
                     <li><a href="#news">News</a></li>
@@ -1703,30 +1828,35 @@
             </nav>
             
             <div class="hero">
-                <h1 class="visually-hidden">Business Optimization, Efficiency & Marketing</h1>
+                <h1 class="visually-hidden">Business Rocket Boost, Efficiency & Marketing</h1>
                 <div class="hero-slider" role="region" aria-roledescription="carousel" aria-label="Featured services">
                     <div class="hero-slides" id="heroSlides" aria-live="off">
-                        <div class="hero-slide is-active" role="group" aria-roledescription="slide" aria-label="1 of 5">
-                            <p class="hero-slide-title serif">Business Optimization &amp; Efficiency</p>
-                            <p>We help businesses run leaner by streamlining operations and cutting inefficiency, with efficiency systems built around how you actually work.</p>
-                            <a href="https://calendly.com/carefreeinv/10m" class="cta-button" target="_blank" rel="noopener">Learn More</a>
+                        <div class="hero-slide is-active" role="group" aria-roledescription="slide" aria-label="1 of 6">
+                            <p class="hero-slide-title serif">Business Rocket Boost</p>
+                            <p>Supercharge any business, from day one to dominant.</p>
+                            <a href="https://calendly.com/carefreeinv/10m" class="cta-button" target="_blank" rel="noopener">Book Your Boost</a>
                         </div>
-                        <div class="hero-slide" role="group" aria-roledescription="slide" aria-label="2 of 5">
+                        <div class="hero-slide" role="group" aria-roledescription="slide" aria-label="2 of 6">
+                            <p class="hero-slide-title serif">Voice-Updated Websites</p>
+                            <p>Have your bot update your site while you're tanning on the beach.</p>
+                            <a href="https://calendly.com/carefreeinv/10m" class="cta-button" target="_blank" rel="noopener">Book a Session</a>
+                        </div>
+                        <div class="hero-slide" role="group" aria-roledescription="slide" aria-label="3 of 6">
                             <p class="hero-slide-title serif">Marketing</p>
                             <p>Strategic marketing services that help your business grow faster.</p>
                             <a href="https://calendly.com/carefreeinv/10m" class="cta-button" target="_blank" rel="noopener">Learn More</a>
                         </div>
-                        <div class="hero-slide" role="group" aria-roledescription="slide" aria-label="3 of 5">
+                        <div class="hero-slide" role="group" aria-roledescription="slide" aria-label="4 of 6">
                             <p class="hero-slide-title serif">AI Systems Administration</p>
                             <p>Configuration, optimization, and security for AI platforms including Azure, NemoClaw, OpenClaw, ChatGPT, and xAI. Linux infrastructure and ongoing administration.</p>
                             <a href="https://calendly.com/carefreeinv/10m" class="cta-button" target="_blank" rel="noopener">Learn More</a>
                         </div>
-                        <div class="hero-slide" role="group" aria-roledescription="slide" aria-label="4 of 5">
+                        <div class="hero-slide" role="group" aria-roledescription="slide" aria-label="5 of 6">
                             <p class="hero-slide-title serif">Software Development</p>
                             <p>Full-stack development across Android, iOS, Java, JavaScript, TypeScript, Python, PHP, Drupal, and more, backed by automated testing with Playwright, Behat, and PHPUnit.</p>
                             <a href="https://calendly.com/carefreeinv/10m" class="cta-button" target="_blank" rel="noopener">Learn More</a>
                         </div>
-                        <div class="hero-slide" role="group" aria-roledescription="slide" aria-label="5 of 5">
+                        <div class="hero-slide" role="group" aria-roledescription="slide" aria-label="6 of 6">
                             <p class="hero-slide-title serif">Website Development</p>
                             <p>Drupal, static sites, and AI-powered website builds. From federal agencies and national media platforms to small-town storefronts.</p>
                             <a href="https://calendly.com/carefreeinv/10m" class="cta-button" target="_blank" rel="noopener">Learn More</a>
@@ -1985,6 +2115,24 @@
          */
         const ARTICLES = [
             {
+                title: "Save with Grok Bot + Jev",
+                summary: "TypeSafe’s Jev is a System One model that returns typed yes/no, choice, score, and image-box judgments instead of generated prose, at published pricing of $0.042 per million input tokens. Carefree Innovation’s synthetic tests scored 32 of 32 in a sanity round and 121 of 123 (98 percent) across routing, fact-checks, contracts, invoices, hardware logs, images, and planning, at about 107–129 milliseconds and roughly $0.016 per 1,000 judgments. The piece argues Grok Bots should hand those narrow calls to Jev so a large assistant only wakes for writing and real reasoning, while noting image boxing is not production-ready and two misses in the suite.",
+                url: "https://x.com/i/article/2125323282748452864",
+                image: "https://pbs.twimg.com/media/HX6rgzdXsAAho_A.jpg",
+                tags: [
+                    "Jev",
+                    "TypeSafe",
+                    { label: "Grok Bot", href: "#project-artificial-intelligence" },
+                    { label: "Agentic AI", href: "#service-ai-integration" },
+                    { label: "AI cost efficiency", href: "#service-ai-integration" }
+                ],
+                publishedAt: "2026-11-25",
+                likes: 2,
+                reposts: 0,
+                views: 159,
+                metricsAsOf: "2026-11-25"
+            },
+            {
                 title: "Three New Hardware Feats",
                 summary: "Pollen Robotics (inside Hugging Face) opened pre-orders for Microduck, a 25-centimeter biped under 800 grams with 15 actuators at $399, with multi-million-dollar pre-order totals reported within a day. Deployable Energy’s Unity Nuclear Battery—a truck-mobile 1 MWe microreactor—was selected for NRIC full-power and maritime tests after reaching initial criticality at Idaho National Laboratory in about 155 days. Beyond Reach Labs unveiled Flarewing rigid deployable solar-array structures aimed at stiff orbital power wings, quoting stow-to-deploy sizes up to 625 m².",
                 url: "https://x.com/i/article/2093834720937447424",
@@ -2000,8 +2148,7 @@
                 likes: 1,
                 reposts: 0,
                 views: 18,
-                metricsAsOf: "2026-10-25"
-            },
+                metricsAsOf: "2026-10-25"            },
             {
                 title: "Orbital AI Scaling",
                 summary: "SpaceX’s first public earnings showed $7.81 billion in revenue (+92% YoY), with Starlink at $4.29 billion and the AI segment at $2.56 billion on $14.1 billion of contracted cloud sales. Management guided to first Starmind AI1 orbital data-center satellite launches next year and multi-GW compute targets through 2027, while CapEx intensity remains elevated. Blue Origin’s ~$10 billion raise and Project Prometheus are framed as the parallel competitive signal.",
@@ -2018,8 +2165,7 @@
                 likes: 2,
                 reposts: 0,
                 views: 317,
-                metricsAsOf: "2026-10-25"
-            },
+                metricsAsOf: "2026-10-25"            },
             {
                 title: "Walled Agentic AI Gardens",
                 summary: "Agentic AI now accounts for 15% of worldwide AI patent grants (up from 7%), with Nvidia leading filings and Microsoft and Google close behind. NVIDIA’s Agent Toolkit can call physics models and solvers; MASQ-style governance patents stake agent control planes; Solidion anode patents target robot runtime; and IBM’s HRL acquisition deepens a dual-path quantum bet. The piece argues the next 12–18 months will reward reliability, security, and energy density—not parameter count alone.",
@@ -2036,8 +2182,7 @@
                 likes: 4,
                 reposts: 0,
                 views: 316,
-                metricsAsOf: "2026-10-25"
-            },
+                metricsAsOf: "2026-10-25"            },
             {
                 title: "The AI Energy Wall Is About to Crack",
                 summary: "Alphabet’s purchase commitments and contractual obligations reached $811 billion as of Q2 2026, underscoring sovereign-scale AI power demand that conventional transistor scaling does not fix. The article maps near-term hardware signals from oscillator-based Unconventional AI (Un-0), Microsoft’s Analog Optical Computer, and a Peking University memristor neural-dynamical chip, plus supporting deals (TDK/Fabric8Labs, Qualcomm/Modular, IBM/HRL). It asks capital allocators which physics bet—oscillators, photonics, or memristors—to size first.",
@@ -2054,8 +2199,7 @@
                 likes: 0,
                 reposts: 0,
                 views: 31,
-                metricsAsOf: "2026-10-25"
-            },
+                metricsAsOf: "2026-10-25"            },
             {
                 title: "The Orbital Compute Race Just Got Real Capital",
                 summary: "SpaceX’s Starmind path (FCC authority sought for up to one million orbital data-center satellites) is set against Blue Origin’s Project Sunrise (up to 51,600 compute satellites) and the Terafab silicon vertical. SpaceX IPO dry powder and Blue Origin’s ~$10 billion external raise fund the race, while environmental groups press for programmatic review of large constellations. Earth-based limits on power, cooling water, land, and permitting are the stated reason space AI is next.",
@@ -2072,8 +2216,7 @@
                 likes: 0,
                 reposts: 0,
                 views: 29,
-                metricsAsOf: "2026-10-25"
-            },
+                metricsAsOf: "2026-10-25"            },
             {
                 title: "BREAKING: Starship Goes Boating!",
                 summary: "Ship 40 deployed 20 Starlink V3 satellites, completed an in-space Raptor relight, reentered cleanly, and soft-splashed in the Indian Ocean before tipping and “going boating.” Booster 20 ascent was nominal, but the landing burn lit only a partial engine set and the booster impacted the Gulf hard. Flight 14 is estimated for late August to mid-September 2026 as the next public checkpoint on booster recovery.",
@@ -2090,8 +2233,7 @@
                 likes: 1,
                 reposts: 1,
                 views: 10248,
-                metricsAsOf: "2026-10-25"
-            },
+                metricsAsOf: "2026-10-25"            },
             {
                 title: "Grok Just Absorbed SpaceX’s Engineering Brain",
                 summary: "Elon confirmed SpaceX engineering data will be added during supplemental training of Grok’s 2T-parameter run (excluding ITAR-restricted material) to improve engineering capability. Tesla’s Q2 materials show Cybercab production underway at GFTX, Optimus lines installing at Fremont, Robotaxi live in seven metros, and Starlink V5 roof integration on Cybercab. The article ties these to SpaceXAI consolidation, Terafab, and a Tesla/SpaceX/X data-loop for physical AI.",
@@ -2108,8 +2250,7 @@
                 likes: 0,
                 reposts: 0,
                 views: 91,
-                metricsAsOf: "2026-10-25"
-            },
+                metricsAsOf: "2026-10-25"            },
             {
                 title: "AMD’s Advancing AI Conference",
                 summary: "As AMD’s Advancing AI conference opens in San Francisco (July 22–23), the piece focuses on Instinct MI450-series inference hardware, EPYC Venice, Helios rack-scale systems, and ROCm amid rising power and cost constraints. It highlights a strategic partnership with Anthropic for up to 2 gigawatts of MI450 GPUs in Helios racks (first gigawatt in H1 2027) and expanded Microsoft Azure collaboration. The argument is that efficiency and diversified hardware—not raw scale alone—will set near-term deployment speed and longer-term AI infrastructure winners.",
@@ -2126,8 +2267,7 @@
                 likes: 2,
                 reposts: 0,
                 views: 75,
-                metricsAsOf: "2026-10-25"
-            }
+                metricsAsOf: "2026-10-25"            }
         ];
 
         (function () {
@@ -2525,14 +2665,57 @@
         })();
         </script>
 
+        <section id="about" class="about-company">
+            <div class="container">
+                <h2 class="serif">About</h2>
+                <div class="about-company-grid">
+                    <div>
+                        <h3 class="serif">Carefree Investments LLC</h3>
+                        <p>Founded in 2022, Carefree Investments LLC is a privately held company. We practice Idea Investment: incubating opportunities and doing what is necessary when a great idea, invention, or innovation appears. Our main charter is to invest and to acquire, create and sell companies that specialize in delivering great product.</p>
+                        <p class="about-company-links">
+                            <a href="https://calendly.com/carefreeinv/10m" target="_blank" rel="noopener noreferrer">Book a Session</a>
+                            <a href="https://github.com/carefreeinv" target="_blank" rel="noopener noreferrer">Get Involved</a>
+                            <a href="https://x.com/carefreeinv" target="_blank" rel="noopener noreferrer">Connect</a>
+                        </p>
+                    </div>
+                    <div class="about-owner">
+                        <img class="about-owner-photo" src="images/daniel.jpg" width="120" height="160" alt="Daniel William Love">
+                        <div class="about-owner-bio">
+                            <h3 class="serif">Daniel William Love</h3>
+                            <p>Daniel William Love founded Carefree Investments with a long-term vision of broad growth and innovation.</p>
+                            <p>He has twenty-plus years in software, ten-plus in hardware, ten-plus in business, three-plus in AI. Capital and craft from the same person, ready to move.</p>
+                            <p class="about-company-links">
+                                <a href="https://www.linkedin.com/in/danielwilliamlove/" target="_blank" rel="noopener noreferrer">Connect</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <section id="services" class="about">
             <div class="container">
                 <div class="about-content">
                     <h2 class="serif">Services</h2>
-                    <p>We primarily help businesses run leaner and grow faster through business optimization, efficiency systems, and marketing services. Founded in 2022, the company was born from a simple idea: combine the stability of real estate with the innovation of technology. We build, innovate, and act. Acquisitions are quickly enhanced with software development, AI integration, media production, and related consulting. We operate with startup energy and agility, moving fast while staying grounded in sound investment principles, driven by the mission to build things that matter.</p>
+                    <p>We primarily help businesses run leaner and grow faster through our Business Rocket Boost accelerator, efficiency systems, and marketing services. Business Rocket Boost gets your business moving faster and running leaner, starting in the very first session.</p>
                 </div>
 
                 <div class="services-grid">
+                    <div class="service-card rocket-boost" id="service-rocket-boost">
+                        <h3>Business Rocket Boost</h3>
+                        <p>Supercharge any business, from day one to dominant.</p>
+                        <p>A business accelerator that sets up an AI assistant to take real work off your plate, so your business moves faster and runs more efficiently. You leave the first session with automations already running.</p>
+                        <p><a href="#service-voice-websites">Includes Voice-Updated Websites →</a></p>
+                        <a href="https://calendly.com/carefreeinv/10m" class="service-link" target="_blank">Book Your Boost →</a>
+                    </div>
+
+                    <div class="service-card voice-websites" id="service-voice-websites">
+                        <h3>Voice-Updated Websites</h3>
+                        <p>Have your bot update your site while you're tanning on the beach.</p>
+                        <p>Low- or zero-maintenance websites: you speak to your bot or agent, and the agent makes the website changes, whether you're on the beach or waiting for your coffee. This site is updated the same way. Grows out of our <a href="#service-rocket-boost">Business Rocket Boost</a> accelerator.</p>
+                        <a href="https://calendly.com/carefreeinv/10m" class="service-link" target="_blank">Book a Session →</a>
+                    </div>
+
                     <div class="service-card ai-integration" id="service-ai-integration">
                         <h3>AI Systems Administration</h3>
                         <p>Configuration, optimization, and security for AI platforms including Azure, NemoClaw, OpenClaw, ChatGPT, and xAI. Linux infrastructure, integration architecture, and ongoing administration.</p>

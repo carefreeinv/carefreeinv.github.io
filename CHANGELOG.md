@@ -6,6 +6,22 @@ All notable changes to this project will be documented in this file.
 
 ### Added
 
+- Added a homepage About section (`#about`) for Carefree Investments LLC
+  (founded 2022): Idea Investment copy, owner bio and thumbnail for
+  Daniel William Love, and Book a Session / Get Involved / Connect links.
+  Nav includes About; `https://carefreeinv.com/#about` (and the
+  `daniellove.com` redirect) now lands on that section.
+- Added a Voice-Updated Websites service card (`#service-voice-websites`)
+  right after Business Rocket Boost in the homepage Services section,
+  cross-linked with Business Rocket Boost both ways, plus a matching hero
+  slide (now slide 2 of 6) linking to booking. Links inside service-card
+  text are styled light blue and underlined for contrast on the dark cards.
+- Added a Business Rocket Boost service card (`#service-rocket-boost`) as the
+  first card in the homepage Services section, with its tagline, accelerator
+  description, and four launch stages (Ignition, Liftoff, Course Correction,
+  Orbit), linking to booking.
+- Added “Save with Grok Bot + Jev” to the homepage Articles block
+  (`ARTICLES` in `index.html`), linking to the live `@carefreeinv` X Article.
 - Added project filter deep links: `/?filter=Drupal,Software` (also `filters=`),
   `/#filter=Drupal,Software`, and `/#projects:Drupal,Software` pre-select those
   project filter(s) (case-insensitive, unknown names ignored) and scroll to the
@@ -31,7 +47,7 @@ All notable changes to this project will be documented in this file.
   (`#service-*`) or projects (`#project-*`); deep links briefly highlight the
   target card. JSON-LD ItemList + schema.org Article markup included.
 - Populated `ARTICLES` with live `@carefreeinv` X Articles (covers, titles,
-  metrics, tags); currently eight entries including “Three New Hardware Feats”
+  metrics, tags); currently nine entries including “Save with Grok Bot + Jev”
   and “AMD’s Advancing AI Conference”.
 - Added the Grok-only `/content-update` skill
   (`.grok/skills/content-update/SKILL.md`) documenting collect/merge/write,
@@ -45,6 +61,17 @@ All notable changes to this project will be documented in this file.
 
 ### Changed
 
+- Reworded Business Rocket Boost copy on the homepage (Services intro,
+  service card, and both booking buttons, now "Book Your Boost") around
+  faster velocity and better efficiency; the internal stage names are no
+  longer shown.
+- Changed the first homepage hero slide (Business Rocket Boost) button from
+  "Learn More" to "Book Your Ignition"; it still opens the same booking link.
+- Refreshed homepage `ARTICLES` engagement counts from the `@carefreeinv`
+  promoting posts observed on 2026-10-24. Titles, summaries, tags, and permalinks
+  are unchanged. `metricsAsOf` on all eight rows is that date.
+- Refreshed homepage `ARTICLES` engagement metrics (`likes` / `reposts` /
+  `views` / `metricsAsOf` 2026-11-25) from live `@carefreeinv` promoting posts.
 - Refreshed homepage `ARTICLES` like counts from syndication of the
   `@carefreeinv` promoting posts (2026-10-25). View counts stay at the
   2026-08-29 figures already on `dev`, because that payload has no view field.
@@ -81,6 +108,10 @@ All notable changes to this project will be documented in this file.
 
 ### Fixed
 
+- `npm start` no longer crashes with an unhandled `EADDRINUSE` stack when
+  port 3000 is taken. It moves to the next free port (3001–3019, then an
+  OS-assigned port) and prints the URL. An explicit `PORT=` still binds
+  that port or exits 1 with a short message.
 - Fixed the address bar not following the Projects filters: selecting or
   deselecting a filter now updates the URL in place (no reload, no new history
   entry) to `?filter=A,B`. The default `Active` filter gives a clean URL and
