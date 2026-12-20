@@ -26,9 +26,8 @@ All notable changes to this project will be documented in this file.
   `/#filter=Drupal,Software`, and `/#projects:Drupal,Software` pre-select those
   project filter(s) (case-insensitive, unknown names ignored) and scroll to the
   Projects section. Existing `#project-<slug>` links are unchanged.
-- Added `Moon` to the homepage Projects list, linking to
-  `https://carefreeinv.com/moon` (description is placeholder copy pending
-  final wording).
+- Added `Luna Base Alpha` (modular lunar-south-pole base concept, beta) to the
+  homepage Projects list, linking to `https://carefreeinv.com/moon`.
 - Added `Orbit` (Starship mission ground tracks and landing projections, beta)
   to the homepage Projects list, linking to
   `https://orbit.carefreeinv.workers.dev/`.
